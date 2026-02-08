@@ -5,14 +5,29 @@ public class Main {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
+        while (true){
 
+            System.out.println();
+            System.out.println("===== STUDENT UTILITY APP =====");
+            System.out.println("1. Add two numbers\n" +
+                    "2, Check if a number is EVEN or ODD\n" +
+                    "3. Print numbers from 1 to N\n" +
+                    "4. Display day of the week\n" +
+                    "5. Exit\n" +
+                    "Enter your choice");
+            int value = scanner.nextInt();
 
-       evenOrOdd(3);
+            if (value == 1){
+                System.out.println("Input first number");
+                int a = scanner.nextInt();
 
-       printNumberToN(4);
+                System.out.println("Input second number");
+                int b = scanner.nextInt();
 
-       daysOfTheWeek(3);
+                addTwoNumbers(a,b);
+            }
 
+        }
     }
 
     public static void addTwoNumbers( int a, int b) {
