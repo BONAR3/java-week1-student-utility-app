@@ -26,6 +26,29 @@ public class Main {
 
                 addTwoNumbers(a,b);
             }
+            else if (value == 2){
+                System.out.println("Input number");
+                int a = scanner.nextInt();
+
+                evenOrOdd(a);
+            }
+            else if (value == 3){
+                System.out.println("Input value of N");
+                int a = scanner.nextInt();
+
+                printNumberToN(a);
+            }
+            else if (value == 4) {
+                System.out.println("Input a number from 1-7");
+                int a = scanner.nextInt();
+
+                daysOfTheWeek(a);
+            }
+            else if (value == 5) {
+                System.out.println("Thank you for using the app");
+                break;
+            }
+
 
         }
     }
